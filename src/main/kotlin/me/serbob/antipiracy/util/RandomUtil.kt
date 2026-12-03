@@ -4,6 +4,7 @@ object RandomUtil {
 
     private val numbers = '0'..'9'
     private val lowerLetters = 'a'..'z'
+    private val hexLetters = 'a'..'f'
     private val upperLetters = 'A'..'Z'
 
     fun randomLength(): Int = (5..20).random()
@@ -14,7 +15,7 @@ object RandomUtil {
     fun randomLowerLetter(): Char = (lowerLetters).random()
 
     fun randomChar(): Char = ((upperLetters) + (lowerLetters) + (numbers)).random()
-    fun randomHexChar(): Char = ((numbers) + (lowerLetters)).random()
+    fun randomHexChar(): Char = ((numbers) + (hexLetters)).random()
 
     fun randomValidJavaString(): String = randomValidJavaString(randomLength())
 
